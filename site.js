@@ -7,7 +7,7 @@ const IC=[`<svg viewBox="0 0 118 104">${st(66,84,9,3.4,6)}</svg>`,`<svg viewBox=
 `<svg viewBox="0 0 164 104">${st(114,66,9,6.6,5)}</svg>`,`<svg viewBox="0 0 150 104">${[0,1,2,3].map(i=>`<rect x="${1+i*27}" y="${13-i*3}" width="22" height="${78+i*6}" rx="4" fill="${RP[i+1]}"/>`).join('')}<rect x="98" y="1" width="50" height="102" rx="6" fill="currentColor"/></svg>`];
 const OP=['موقع شخصي كامل','صفحة مختصرة','شجرة عائلة','عرض تقديمي','مقطع قصير','مو متأكد، أبي استشارتكم'];
 // WhatsApp number in international form, digits only. Empty until the owner gives the real one: the button then says so and nothing opens.
-const WA='',API='https://mawsoom-preview.pages.dev/api/request';
+const WA='966502434643',API='https://mawsoom-preview.pages.dev/api/request';
 // one voice, five audiences: [headline word, verb], [form heading, hint]
 const VO=[['هنا يبدأ أثرك.','وش تشتغل؟ ومين تبي يشوف موقعك؟'],['رابط واحد يكفيك.','وش الروابط اللي تبي تجمعها؟'],['نبدأ من اسم الجد.','كم جيل تقريبًا؟ ومين عنده الأسماء؟'],['خلّ فكرتك توصل.','العرض لمين؟ ومتى موعده؟'],['ثواني، وتوصل رسالتك.','وش الرسالة؟ ووين بتنشر المقطع؟'],['قل لنا، ونختار معك.','اكتبها مثل ما تجي في بالك']];
 const NM=['ريم خالد','بدر ماجد','عائلة آل يوسف','مدار','بداية'];
